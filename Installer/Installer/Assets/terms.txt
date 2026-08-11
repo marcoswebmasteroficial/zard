@@ -1,0 +1,1157 @@
+﻿# TERMOS DE USO
+
+## ZARD ONLINE
+
+Data de Vigência: 10/08/2026
+Versão: 1.0
+
+Desenvolvedora/Administradora: Zard
+E-mail de contato: 
+
+
+## 1. ACEITAÇÃO DOS TERMOS
+
+1.1. Ao instalar, acessar, criar uma conta ou utilizar o MMORPG ZARD ONLINE, o usuário declara que leu, compreendeu e concorda com estes Termos de Uso.
+
+1.2. Caso o usuário não concorde com qualquer disposição destes Termos, deverá interromper imediatamente o uso do Jogo e desinstalar o respectivo cliente.
+
+1.3. A utilização do Jogo após alterações nestes Termos poderá constituir aceitação da versão atualizada, observados os direitos legalmente assegurados ao usuário.
+
+1.4. A administradora poderá modificar estes Termos quando necessário, especialmente para adequação do Jogo, alterações de funcionalidades, segurança, legislação ou funcionamento dos serviços.
+
+1.5. A versão vigente dos Termos será disponibilizada por meio do cliente do Jogo, site oficial ou outros canais oficiais.
+
+
+## 2. SOBRE O JOGO E O SERVIÇO
+
+2.1. O ZARD ONLINE é um MMORPG online que permite aos usuários criar personagens, explorar o mundo virtual, participar de atividades, interagir com outros jogadores e utilizar funcionalidades disponibilizadas pela administradora.
+
+2.2. O Jogo depende de conexão com a Internet e de servidores necessários para autenticação, armazenamento de informações, personagens, inventário e demais funcionalidades online.
+
+2.3. A administradora poderá realizar manutenções programadas ou emergenciais nos servidores.
+
+2.4. Durante períodos de manutenção, atualização ou problemas técnicos, determinadas funcionalidades ou o acesso ao Jogo poderão ficar temporariamente indisponíveis.
+
+2.5. A administradora poderá modificar, adicionar, remover ou alterar funcionalidades do Jogo, incluindo classes, habilidades, mapas, monstros, itens, sistemas, eventos, missões e regras de balanceamento.
+
+2.6. O usuário reconhece que um MMORPG é um serviço em constante desenvolvimento e que determinadas funcionalidades podem ser alteradas ao longo do tempo.
+
+2.7. A administradora não garante que o Jogo permanecerá disponível de forma ininterrupta ou livre de erros.
+
+
+## 3. CONTA DO USUÁRIO
+
+3.1. Para acessar determinadas funcionalidades, o usuário poderá precisar criar uma conta.
+
+3.2. O usuário é responsável pelas informações fornecidas durante o cadastro e deverá mantê-las atualizadas quando necessário.
+
+3.3. O usuário é responsável pela segurança de sua conta, incluindo:
+
+- nome de usuário;
+- senha;
+- e-mail;
+- códigos de autenticação;
+- chaves de recuperação;
+- demais credenciais associadas à conta.
+
+3.4. O usuário não deverá compartilhar sua senha ou credenciais de acesso com terceiros.
+
+3.5. A administradora nunca solicitará a senha do usuário por meio de mensagens, Discord, redes sociais ou outros canais não oficiais.
+
+3.6. Qualquer atividade realizada por meio da conta poderá ser considerada de responsabilidade do titular, salvo quando houver comprovação de acesso indevido ou comprometimento da conta.
+
+3.7. O usuário deverá comunicar imediatamente à administradora qualquer suspeita de invasão, roubo ou comprometimento de sua conta.
+
+3.8. É proibida a venda, transferência, aluguel, empréstimo ou comercialização de contas, salvo quando expressamente permitido pela administradora.
+
+
+## 4. PERSONAGENS
+
+4.1. Os personagens criados dentro do Jogo fazem parte do ambiente virtual do MMORPG e estão vinculados à conta do usuário.
+
+4.2. O usuário não adquire propriedade sobre os personagens, níveis, atributos, equipamentos ou demais elementos virtuais.
+
+4.3. A administradora poderá realizar alterações técnicas ou de balanceamento que afetem atributos, habilidades, equipamentos ou outras características dos personagens.
+
+4.4. A administradora poderá remover nomes de personagens que violem estes Termos, sejam ofensivos, fraudulentos ou que infrinjam direitos de terceiros.
+
+4.5. O usuário não poderá utilizar nomes que:
+
+- imitem administradores ou membros da equipe;
+- sejam utilizados para fraude;
+- sejam ofensivos ou discriminatórios;
+- infrinjam direitos de terceiros;
+- tenham como objetivo enganar outros jogadores.
+
+
+## 5. ITENS VIRTUAIS E MOEDA DO JOGO
+
+5.1. O Jogo poderá disponibilizar moedas virtuais, equipamentos, personagens, skins, cosméticos, consumíveis, montarias, pets, itens, serviços e outros elementos virtuais.
+
+5.2. Os itens e moedas virtuais são elementos integrantes do Jogo e não constituem propriedade física do usuário.
+
+5.3. Salvo quando expressamente autorizado pela administradora, é proibido vender, comprar, trocar ou comercializar itens ou moedas virtuais fora dos sistemas oficiais disponibilizados pelo Jogo.
+
+5.4. É proibida a comercialização de itens virtuais por:
+
+- dinheiro real;
+- criptomoedas;
+- cartões-presente;
+- outros jogos;
+- contas de terceiros;
+- serviços externos;
+
+quando essa prática não for expressamente autorizada pela administradora.
+
+5.5. A administradora poderá alterar características, quantidade, disponibilidade ou funcionamento de itens virtuais para fins de balanceamento, segurança ou atualização do Jogo.
+
+5.6. A administradora poderá remover itens obtidos por meio de fraude, exploração de falhas, utilização de programas não autorizados ou outras práticas proibidas.
+
+
+## 6. COMPRAS E PAGAMENTOS
+
+6.1. O Jogo poderá disponibilizar produtos e serviços digitais mediante pagamento.
+
+6.2. Os produtos poderão incluir, entre outros:
+
+- moedas virtuais;
+- itens cosméticos;
+- pacotes;
+- passes;
+- assinaturas;
+- benefícios VIP;
+- serviços relacionados à conta;
+- conteúdos adicionais.
+
+6.3. Os preços, condições e características dos produtos serão apresentados antes da conclusão da compra.
+
+6.4. O usuário deverá utilizar meios de pagamento válidos e autorizados.
+
+6.5. Compras realizadas de forma fraudulenta, mediante utilização indevida de cartão, chargeback abusivo ou outros mecanismos fraudulentos poderão resultar em suspensão da conta e demais medidas cabíveis.
+
+6.6. Solicitações de cancelamento, reembolso ou contestação serão tratadas conforme a legislação aplicável, as condições da oferta e as regras do meio de pagamento utilizado.
+
+6.7. Itens digitais poderão possuir regras específicas de utilização, disponibilidade e entrega, que serão informadas antes da compra quando aplicável.
+
+
+## 7. CONDUTA DOS JOGADORES
+
+7.1. O usuário deverá manter comportamento adequado durante sua utilização do Jogo.
+
+7.2. É proibido:
+
+- praticar ou incentivar assédio;
+- ameaçar outros jogadores;
+- praticar discriminação;
+- utilizar discurso de ódio;
+- divulgar informações pessoais de terceiros;
+- realizar perseguição ou intimidação;
+- utilizar linguagem abusiva de forma reiterada;
+- aplicar golpes em outros jogadores;
+- realizar fraude;
+- tentar obter acesso à conta de terceiros.
+
+7.3. Também é proibida qualquer tentativa de prejudicar deliberadamente a experiência de outros jogadores por meio de métodos não autorizados.
+
+7.4. A administradora poderá investigar denúncias e tomar medidas contra contas envolvidas em comportamentos incompatíveis com estes Termos.
+
+
+## 8. TRAPAÇAS, BOTS E PROGRAMAS NÃO AUTORIZADOS
+
+8.1. É expressamente proibida a utilização de programas, ferramentas ou métodos destinados a obter vantagem indevida no Jogo.
+
+8.2. São exemplos de práticas proibidas:
+
+- bots;
+- macros automatizados;
+- speed hacks;
+- teleport hacks;
+- programas de automação;
+- ferramentas de injeção de código;
+- alteração não autorizada da memória do cliente;
+- manipulação de pacotes de rede;
+- exploração deliberada de falhas;
+- duplicação de itens;
+- automação de farm;
+- scripts destinados a jogar automaticamente;
+- programas que forneçam vantagem competitiva não autorizada.
+
+8.3. Também é proibido modificar o cliente do Jogo com o objetivo de obter vantagem indevida ou burlar mecanismos de segurança.
+
+8.4. A administradora poderá utilizar mecanismos técnicos de segurança, monitoramento e prevenção contra fraudes e trapaças.
+
+8.5. Esses mecanismos poderão verificar informações técnicas necessárias para identificar comportamentos incompatíveis com as regras do Jogo, respeitando a legislação aplicável e a Política de Privacidade.
+
+
+## 9. EXPLORAÇÃO DE BUGS E FALHAS
+
+9.1. O usuário não poderá explorar intencionalmente falhas, bugs ou vulnerabilidades para obter vantagem.
+
+9.2. Ao identificar uma falha que possa afetar a economia, segurança ou funcionamento do Jogo, o usuário deverá comunicá-la à equipe responsável.
+
+9.3. É proibido:
+
+- duplicar itens utilizando bugs;
+- aumentar artificialmente moedas;
+- manipular experiência;
+- acessar áreas não autorizadas;
+- obter itens de maneira irregular;
+- divulgar métodos de exploração com objetivo de prejudicar o servidor.
+
+9.4. A administradora poderá remover ganhos obtidos por meio de exploração de falhas e tomar medidas disciplinares contra as contas envolvidas.
+
+
+## 10. ENGENHARIA REVERSA E MODIFICAÇÃO DO CLIENTE
+
+10.1. Salvo quando expressamente autorizado pela administradora ou permitido pela legislação aplicável, é proibido:
+
+- modificar o cliente;
+- decompilar;
+- desmontar;
+- realizar engenharia reversa;
+- tentar obter o código-fonte;
+- remover mecanismos de segurança;
+- contornar sistemas de proteção;
+- criar clientes modificados;
+- criar servidores privados não autorizados.
+
+10.2. Também é proibida a criação de ferramentas destinadas a reproduzir ou substituir funcionalidades essenciais do servidor oficial.
+
+
+## 11. SERVIDORES PRIVADOS
+
+11.1. É proibida a criação, disponibilização ou manutenção de servidores privados que utilizem código, arquivos, protocolos, recursos ou elementos proprietários do ZARD ONLINE sem autorização expressa.
+
+11.2. Também é proibido utilizar o nome, marca, personagens, mapas, arquivos ou demais elementos do Jogo para criar um serviço que possa ser confundido com o servidor oficial.
+
+
+## 12. PROPRIEDADE INTELECTUAL
+
+12.1. O Jogo, incluindo seu código, servidor, cliente, personagens, mapas, músicas, efeitos sonoros, artes, modelos 3D, histórias, nomes, marcas, interfaces e demais elementos, pertence à administradora ou aos respectivos licenciadores.
+
+12.2. O usuário recebe apenas uma licença limitada, pessoal, revogável e não exclusiva para utilizar o Jogo de acordo com estes Termos.
+
+12.3. Nenhuma disposição destes Termos transfere ao usuário qualquer direito de propriedade sobre o Jogo.
+
+12.4. É proibida a reprodução, distribuição, comercialização ou utilização não autorizada dos elementos protegidos do Jogo.
+
+
+## 13. CONTEÚDO CRIADO PELO USUÁRIO
+
+13.1. O Jogo poderá permitir que os usuários enviem ou publiquem conteúdos, como:
+
+- mensagens;
+- nomes;
+- imagens;
+- comentários;
+- textos;
+- clãs;
+- guildas;
+- descrições;
+- outros conteúdos disponibilizados pelas funcionalidades do Jogo.
+
+13.2. O usuário permanece responsável pelo conteúdo que publicar.
+
+13.3. É proibido publicar conteúdo que:
+
+- viole a legislação;
+- infrinja direitos autorais;
+- contenha informações pessoais de terceiros;
+- seja fraudulento;
+- contenha malware;
+- promova atividades ilegais;
+- contenha conteúdo discriminatório ou de assédio.
+
+13.4. A administradora poderá remover conteúdos que violem estes Termos ou as regras da comunidade.
+
+
+## 14. GUILDS, CLÃS E INTERAÇÃO ENTRE JOGADORES
+
+14.1. O Jogo poderá disponibilizar sistemas de guildas, clãs, grupos e comunidades.
+
+14.2. Os administradores de guildas são responsáveis pelas configurações e decisões realizadas dentro das ferramentas disponibilizadas pelo Jogo.
+
+14.3. A administradora não será responsável por acordos particulares realizados entre jogadores fora dos sistemas oficiais do Jogo.
+
+14.4. É proibido utilizar guildas, clãs ou grupos para organizar atividades fraudulentas, ataques coordenados a outros usuários ou outras práticas proibidas.
+
+
+## 15. DISPONIBILIDADE DOS SERVIDORES
+
+15.1. A administradora poderá realizar manutenções programadas ou emergenciais.
+
+15.2. O servidor poderá ficar temporariamente indisponível em razão de:
+
+- manutenção;
+- atualizações;
+- falhas técnicas;
+- ataques cibernéticos;
+- problemas de infraestrutura;
+- falhas de provedores;
+- problemas de conectividade;
+- situações de força maior.
+
+15.3. Sempre que possível, manutenções programadas serão comunicadas previamente.
+
+15.4. A administradora poderá reiniciar servidores ou realizar intervenções emergenciais quando necessário para preservar a estabilidade e segurança do Jogo.
+
+
+## 16. ATUALIZAÇÕES E ALTERAÇÕES DO JOGO
+
+16.1. O cliente poderá receber atualizações automáticas ou manuais.
+
+16.2. As atualizações poderão incluir:
+
+- novos conteúdos;
+- correções de bugs;
+- alterações de balanceamento;
+- melhorias de segurança;
+- alterações gráficas;
+- alterações de sistemas;
+- novos mapas;
+- novos personagens;
+- novos itens;
+- remoção ou substituição de funcionalidades.
+
+16.3. Algumas atualizações poderão ser necessárias para continuar acessando o servidor.
+
+16.4. A administradora poderá alterar sistemas e mecânicas do Jogo para preservar seu equilíbrio e funcionamento.
+
+
+## 17. SEGURANÇA E ANTI-CHEAT
+
+17.1. O Jogo poderá utilizar sistemas destinados a identificar comportamentos incompatíveis com as regras, incluindo mecanismos anti-cheat, anti-bot e antifraude.
+
+17.2. Esses mecanismos poderão analisar informações técnicas relacionadas ao funcionamento do cliente e da comunicação com os servidores.
+
+17.3. O usuário não poderá desativar, bloquear ou tentar contornar mecanismos de segurança utilizados pelo Jogo.
+
+17.4. Tentativas de manipular ou interferir nos sistemas de segurança poderão resultar em suspensão ou encerramento da conta.
+
+
+## 18. SUSPENSÃO E BANIMENTO
+
+18.1. A administradora poderá aplicar medidas disciplinares quando houver violação destes Termos ou das regras oficiais do Jogo.
+
+18.2. As medidas poderão incluir:
+
+- advertência;
+- remoção de conteúdo;
+- remoção de itens obtidos irregularmente;
+- bloqueio temporário;
+- suspensão temporária;
+- suspensão permanente;
+- encerramento da conta.
+
+18.3. A gravidade da penalidade poderá considerar:
+
+- natureza da infração;
+- reincidência;
+- vantagem obtida;
+- prejuízo causado a terceiros;
+- impacto na economia do Jogo;
+- impacto na segurança;
+- tentativa de ocultação da infração.
+
+18.4. Infrações graves poderão resultar em suspensão ou encerramento imediato da conta.
+
+18.5. A administradora poderá adotar medidas preventivas durante investigações de fraude ou comprometimento da segurança.
+
+18.6. O usuário poderá entrar em contato com o suporte para solicitar revisão de uma penalidade, conforme os procedimentos disponibilizados pela administradora.
+
+
+## 19. CONTAS COMPROMETIDAS
+
+19.1. Caso uma conta seja comprometida por terceiros, o usuário deverá comunicar imediatamente a administradora.
+
+19.2. A administradora poderá bloquear temporariamente a conta para preservar sua segurança.
+
+19.3. A recuperação de itens, personagens ou progresso poderá depender da disponibilidade de registros técnicos e das possibilidades de restauração do sistema.
+
+19.4. A administradora não garante que será possível restaurar todos os dados perdidos.
+
+
+## 20. PROTEÇÃO DE DADOS E PRIVACIDADE
+
+20.1. O Jogo poderá coletar e tratar dados pessoais necessários para prestação, segurança e funcionamento dos serviços.
+
+20.2. Esses dados poderão incluir, conforme aplicável:
+
+- informações de cadastro;
+- identificadores da conta;
+- endereço de e-mail;
+- informações de acesso;
+- endereço IP;
+- informações do dispositivo;
+- registros de conexão;
+- informações relacionadas ao funcionamento do cliente;
+- registros de atividades dentro do Jogo;
+- informações relacionadas a compras;
+- registros necessários para prevenção de fraude.
+
+20.3. O tratamento de dados pessoais será realizado de acordo com a legislação aplicável e com a Política de Privacidade do Jogo.
+
+20.4. O usuário deverá consultar a Política de Privacidade para obter informações detalhadas sobre coleta, utilização, armazenamento, compartilhamento e direitos relacionados aos seus dados pessoais.
+
+20.5. A Política de Privacidade constitui documento complementar e integrante destes Termos de Uso.
+
+
+## 21. REGISTROS DE SEGURANÇA E ANTI-FRAUDE
+
+21.1. Para proteger o Jogo e seus usuários, poderão ser mantidos registros técnicos relacionados a acessos, conexões, erros, atividades suspeitas e eventos de segurança.
+
+21.2. Esses registros poderão ser utilizados para:
+
+- prevenção de fraudes;
+- investigação de trapaças;
+- segurança da conta;
+- investigação de abuso;
+- proteção da infraestrutura;
+- cumprimento de obrigações legais.
+
+21.3. A utilização e retenção desses registros observarão a legislação aplicável e a Política de Privacidade.
+
+
+## 22. CRIANÇAS E ADOLESCENTES
+
+22.1. O acesso ao Jogo estará sujeito à classificação indicativa e às regras aplicáveis à faixa etária correspondente.
+
+22.2. Quando necessário, a utilização do Jogo por menores deverá ocorrer com a participação ou autorização do responsável legal, conforme a legislação aplicável.
+
+22.3. A administradora poderá implementar mecanismos adicionais de proteção para usuários menores de idade.
+
+
+## 23. LIMITAÇÃO DE RESPONSABILIDADE
+
+23.1. O Jogo é disponibilizado dentro das condições técnicas existentes e poderá apresentar indisponibilidades, erros ou interrupções.
+
+23.2. A administradora não será responsável por problemas decorrentes exclusivamente de:
+
+- conexão de Internet do usuário;
+- problemas no computador;
+- incompatibilidade de hardware;
+- falhas no sistema operacional;
+- programas de terceiros;
+- vírus ou malware;
+- interrupções de provedores externos;
+- problemas de infraestrutura de terceiros.
+
+23.3. A administradora não garante que o progresso, itens, personagens ou demais elementos virtuais permanecerão disponíveis indefinidamente.
+
+23.4. O usuário reconhece que determinados elementos virtuais podem ser modificados em razão de atualizações, correções, balanceamento ou segurança.
+
+23.5. As limitações de responsabilidade deste documento deverão ser interpretadas em conformidade com os direitos que não podem ser afastados pela legislação aplicável.
+
+
+## 24. ENCERRAMENTO DO SERVIÇO
+
+24.1. A administradora poderá, mediante as condições aplicáveis e observada a legislação pertinente, encerrar ou modificar o Jogo, servidores ou determinadas funcionalidades.
+
+24.2. Em caso de encerramento definitivo, a administradora poderá comunicar os usuários pelos canais oficiais quando razoavelmente possível.
+
+24.3. O encerramento do servidor poderá resultar na indisponibilidade de personagens, itens, progresso e demais elementos virtuais.
+
+24.4. Itens e moedas virtuais não representam moeda oficial, investimento ou ativo financeiro.
+
+24.5. Salvo quando expressamente permitido pela administradora, itens, personagens e moedas virtuais não poderão ser convertidos em dinheiro real.
+
+
+## 25. PROIBIÇÃO DE FRAUDE
+
+25.1. É proibido utilizar o Jogo para realizar ou facilitar atividades fraudulentas.
+
+25.2. Também são proibidos:
+
+- chargebacks fraudulentos;
+- utilização de cartões de terceiros sem autorização;
+- falsificação de comprovantes;
+- manipulação de sistemas de pagamento;
+- exploração de falhas de pagamento;
+- obtenção fraudulenta de moedas ou itens;
+- venda fraudulenta de contas.
+
+25.3. Atividades suspeitas poderão ser investigadas e encaminhadas às autoridades competentes quando necessário.
+
+
+## 26. COMUNICAÇÃO OFICIAL
+
+26.1. As comunicações oficiais do Jogo poderão ocorrer por meio de:
+
+- cliente do jogo;
+- site oficial;
+- fórum oficial;
+- e-mail;
+- Discord oficial;
+- redes sociais oficiais;
+- outros canais divulgados pela administradora.
+
+26.2. O usuário deverá verificar os canais oficiais para acompanhar atualizações, manutenções e alterações relevantes.
+
+
+## 27. SUPORTE
+
+27.1. O suporte poderá ser disponibilizado por meio de [SITE/DISCORD/EMAIL/SISTEMA DE TICKETS].
+
+27.2. O suporte poderá auxiliar em questões relacionadas a:
+
+- acesso à conta;
+- problemas técnicos;
+- pagamentos;
+- denúncias;
+- segurança;
+- bugs;
+- recuperação de conta.
+
+27.3. A equipe de suporte poderá solicitar informações necessárias para verificar a titularidade da conta.
+
+27.4. A equipe nunca deverá solicitar a senha da conta.
+
+
+## 28. ALTERAÇÕES NAS REGRAS DO JOGO
+
+28.1. As regras de conduta poderão ser atualizadas conforme o desenvolvimento da comunidade e do Jogo.
+
+28.2. Alterações poderão ser realizadas para:
+
+- melhorar a experiência dos jogadores;
+- combater fraudes;
+- preservar a economia;
+- corrigir abusos;
+- melhorar a segurança;
+- adequar o Jogo à legislação.
+
+28.3. A versão mais recente das regras será disponibilizada nos canais oficiais.
+
+
+## 29. LEGISLAÇÃO APLICÁVEL
+
+29.1. Estes Termos serão interpretados de acordo com as leis da República Federativa do Brasil.
+
+29.2. A utilização do serviço online também observará a legislação brasileira aplicável ao ambiente digital, incluindo o Marco Civil da Internet, quando aplicável.
+
+29.3. As disposições destes Termos não têm por objetivo excluir direitos assegurados obrigatoriamente pela legislação aplicável.
+
+
+## 30. RESOLUÇÃO DE DISPUTAS
+
+30.1. Eventuais problemas deverão, preferencialmente, ser inicialmente encaminhados ao suporte oficial para tentativa de resolução.
+
+30.2. Caso não seja possível solucionar a questão administrativamente, serão observados os mecanismos de resolução de conflitos previstos na legislação aplicável.
+
+30.3. Quando houver relação de consumo, serão respeitadas as regras de competência e demais direitos previstos na legislação de proteção ao consumidor.
+
+
+## 31. DISPOSIÇÕES FINAIS
+
+31.1. Caso qualquer disposição destes Termos seja considerada inválida ou inexigível, as demais disposições permanecerão em vigor na extensão permitida pela legislação.
+
+31.2. A eventual tolerância da administradora em relação a determinada violação não constituirá renúncia ao direito de exigir o cumprimento destes Termos posteriormente.
+
+31.3. Estes Termos, juntamente com a Política de Privacidade e demais regras oficiais do Jogo, constituem as condições aplicáveis à utilização do serviço.
+
+31.4. Em caso de conflito entre documentos, deverá ser observada a legislação aplicável e, quando pertinente, a ordem de prevalência definida nos documentos oficiais.
+
+
+## 32. RECOMENDAÇÕES DE SEGURANÇA
+
+32.1. O usuário deve:
+
+- utilizar senha exclusiva;
+- ativar autenticação adicional quando disponível;
+- não compartilhar sua conta;
+- não utilizar programas suspeitos;
+- baixar o cliente somente de fontes oficiais;
+- não compartilhar códigos de recuperação;
+- desconfiar de ofertas fora dos canais oficiais.
+
+32.2. A administradora nunca garante a segurança de contas que tenham suas credenciais voluntariamente compartilhadas pelo titular.
+
+
+## 33. CONTATO
+
+Para dúvidas, denúncias, solicitações ou suporte:
+
+ZARD ONLINE
+
+Jogo: ZARD ONLINE
+
+E-mail: [suporte@seudominio.com]
+
+Site: 
+
+Discord oficial: 
+
+
+Última atualização: 01/01/2026
+Versão: 1.0
+
+ZARD — Todos os direitos reservados.
+
+# TERMOS DE USO
+
+## MMORPG ZARD ONLINE
+
+Data de Vigência: 01/01/2026
+Versão: 1.0
+
+Desenvolvedora/Administradora: ZARD ONLINE
+E-mail de contato: 
+
+
+## 1. ACEITAÇÃO DOS TERMOS
+
+1.1. Ao instalar, acessar, criar uma conta ou utilizar o MMORPG ZARD ONLINE, o usuário declara que leu, compreendeu e concorda com estes Termos de Uso.
+
+1.2. Caso o usuário não concorde com qualquer disposição destes Termos, deverá interromper imediatamente o uso do Jogo e desinstalar o respectivo cliente.
+
+1.3. A utilização do Jogo após alterações nestes Termos poderá constituir aceitação da versão atualizada, observados os direitos legalmente assegurados ao usuário.
+
+1.4. A administradora poderá modificar estes Termos quando necessário, especialmente para adequação do Jogo, alterações de funcionalidades, segurança, legislação ou funcionamento dos serviços.
+
+1.5. A versão vigente dos Termos será disponibilizada por meio do cliente do Jogo, site oficial ou outros canais oficiais.
+
+
+## 2. SOBRE O JOGO E O SERVIÇO
+
+2.1. O ZARD ONLINE é um MMORPG online que permite aos usuários criar personagens, explorar o mundo virtual, participar de atividades, interagir com outros jogadores e utilizar funcionalidades disponibilizadas pela administradora.
+
+2.2. O Jogo depende de conexão com a Internet e de servidores necessários para autenticação, armazenamento de informações, personagens, inventário e demais funcionalidades online.
+
+2.3. A administradora poderá realizar manutenções programadas ou emergenciais nos servidores.
+
+2.4. Durante períodos de manutenção, atualização ou problemas técnicos, determinadas funcionalidades ou o acesso ao Jogo poderão ficar temporariamente indisponíveis.
+
+2.5. A administradora poderá modificar, adicionar, remover ou alterar funcionalidades do Jogo, incluindo classes, habilidades, mapas, monstros, itens, sistemas, eventos, missões e regras de balanceamento.
+
+2.6. O usuário reconhece que um MMORPG é um serviço em constante desenvolvimento e que determinadas funcionalidades podem ser alteradas ao longo do tempo.
+
+2.7. A administradora não garante que o Jogo permanecerá disponível de forma ininterrupta ou livre de erros.
+
+
+## 3. CONTA DO USUÁRIO
+
+3.1. Para acessar determinadas funcionalidades, o usuário poderá precisar criar uma conta.
+
+3.2. O usuário é responsável pelas informações fornecidas durante o cadastro e deverá mantê-las atualizadas quando necessário.
+
+3.3. O usuário é responsável pela segurança de sua conta, incluindo:
+
+- nome de usuário;
+- senha;
+- e-mail;
+- códigos de autenticação;
+- chaves de recuperação;
+- demais credenciais associadas à conta.
+
+3.4. O usuário não deverá compartilhar sua senha ou credenciais de acesso com terceiros.
+
+3.5. A administradora nunca solicitará a senha do usuário por meio de mensagens, Discord, redes sociais ou outros canais não oficiais.
+
+3.6. Qualquer atividade realizada por meio da conta poderá ser considerada de responsabilidade do titular, salvo quando houver comprovação de acesso indevido ou comprometimento da conta.
+
+3.7. O usuário deverá comunicar imediatamente à administradora qualquer suspeita de invasão, roubo ou comprometimento de sua conta.
+
+3.8. É proibida a venda, transferência, aluguel, empréstimo ou comercialização de contas, salvo quando expressamente permitido pela administradora.
+
+
+## 4. PERSONAGENS
+
+4.1. Os personagens criados dentro do Jogo fazem parte do ambiente virtual do MMORPG e estão vinculados à conta do usuário.
+
+4.2. O usuário não adquire propriedade sobre os personagens, níveis, atributos, equipamentos ou demais elementos virtuais.
+
+4.3. A administradora poderá realizar alterações técnicas ou de balanceamento que afetem atributos, habilidades, equipamentos ou outras características dos personagens.
+
+4.4. A administradora poderá remover nomes de personagens que violem estes Termos, sejam ofensivos, fraudulentos ou que infrinjam direitos de terceiros.
+
+4.5. O usuário não poderá utilizar nomes que:
+
+- imitem administradores ou membros da equipe;
+- sejam utilizados para fraude;
+- sejam ofensivos ou discriminatórios;
+- infrinjam direitos de terceiros;
+- tenham como objetivo enganar outros jogadores.
+
+
+## 5. ITENS VIRTUAIS E MOEDA DO JOGO
+
+5.1. O Jogo poderá disponibilizar moedas virtuais, equipamentos, personagens, skins, cosméticos, consumíveis, montarias, pets, itens, serviços e outros elementos virtuais.
+
+5.2. Os itens e moedas virtuais são elementos integrantes do Jogo e não constituem propriedade física do usuário.
+
+5.3. Salvo quando expressamente autorizado pela administradora, é proibido vender, comprar, trocar ou comercializar itens ou moedas virtuais fora dos sistemas oficiais disponibilizados pelo Jogo.
+
+5.4. É proibida a comercialização de itens virtuais por:
+
+- dinheiro real;
+- criptomoedas;
+- cartões-presente;
+- outros jogos;
+- contas de terceiros;
+- serviços externos;
+
+quando essa prática não for expressamente autorizada pela administradora.
+
+5.5. A administradora poderá alterar características, quantidade, disponibilidade ou funcionamento de itens virtuais para fins de balanceamento, segurança ou atualização do Jogo.
+
+5.6. A administradora poderá remover itens obtidos por meio de fraude, exploração de falhas, utilização de programas não autorizados ou outras práticas proibidas.
+
+
+## 6. COMPRAS E PAGAMENTOS
+
+6.1. O Jogo poderá disponibilizar produtos e serviços digitais mediante pagamento.
+
+6.2. Os produtos poderão incluir, entre outros:
+
+- moedas virtuais;
+- itens cosméticos;
+- pacotes;
+- passes;
+- assinaturas;
+- benefícios VIP;
+- serviços relacionados à conta;
+- conteúdos adicionais.
+
+6.3. Os preços, condições e características dos produtos serão apresentados antes da conclusão da compra.
+
+6.4. O usuário deverá utilizar meios de pagamento válidos e autorizados.
+
+6.5. Compras realizadas de forma fraudulenta, mediante utilização indevida de cartão, chargeback abusivo ou outros mecanismos fraudulentos poderão resultar em suspensão da conta e demais medidas cabíveis.
+
+6.6. Solicitações de cancelamento, reembolso ou contestação serão tratadas conforme a legislação aplicável, as condições da oferta e as regras do meio de pagamento utilizado.
+
+6.7. Itens digitais poderão possuir regras específicas de utilização, disponibilidade e entrega, que serão informadas antes da compra quando aplicável.
+
+
+## 7. CONDUTA DOS JOGADORES
+
+7.1. O usuário deverá manter comportamento adequado durante sua utilização do Jogo.
+
+7.2. É proibido:
+
+- praticar ou incentivar assédio;
+- ameaçar outros jogadores;
+- praticar discriminação;
+- utilizar discurso de ódio;
+- divulgar informações pessoais de terceiros;
+- realizar perseguição ou intimidação;
+- utilizar linguagem abusiva de forma reiterada;
+- aplicar golpes em outros jogadores;
+- realizar fraude;
+- tentar obter acesso à conta de terceiros.
+
+7.3. Também é proibida qualquer tentativa de prejudicar deliberadamente a experiência de outros jogadores por meio de métodos não autorizados.
+
+7.4. A administradora poderá investigar denúncias e tomar medidas contra contas envolvidas em comportamentos incompatíveis com estes Termos.
+
+
+## 8. TRAPAÇAS, BOTS E PROGRAMAS NÃO AUTORIZADOS
+
+8.1. É expressamente proibida a utilização de programas, ferramentas ou métodos destinados a obter vantagem indevida no Jogo.
+
+8.2. São exemplos de práticas proibidas:
+
+- bots;
+- macros automatizados;
+- speed hacks;
+- teleport hacks;
+- programas de automação;
+- ferramentas de injeção de código;
+- alteração não autorizada da memória do cliente;
+- manipulação de pacotes de rede;
+- exploração deliberada de falhas;
+- duplicação de itens;
+- automação de farm;
+- scripts destinados a jogar automaticamente;
+- programas que forneçam vantagem competitiva não autorizada.
+
+8.3. Também é proibido modificar o cliente do Jogo com o objetivo de obter vantagem indevida ou burlar mecanismos de segurança.
+
+8.4. A administradora poderá utilizar mecanismos técnicos de segurança, monitoramento e prevenção contra fraudes e trapaças.
+
+8.5. Esses mecanismos poderão verificar informações técnicas necessárias para identificar comportamentos incompatíveis com as regras do Jogo, respeitando a legislação aplicável e a Política de Privacidade.
+
+
+## 9. EXPLORAÇÃO DE BUGS E FALHAS
+
+9.1. O usuário não poderá explorar intencionalmente falhas, bugs ou vulnerabilidades para obter vantagem.
+
+9.2. Ao identificar uma falha que possa afetar a economia, segurança ou funcionamento do Jogo, o usuário deverá comunicá-la à equipe responsável.
+
+9.3. É proibido:
+
+- duplicar itens utilizando bugs;
+- aumentar artificialmente moedas;
+- manipular experiência;
+- acessar áreas não autorizadas;
+- obter itens de maneira irregular;
+- divulgar métodos de exploração com objetivo de prejudicar o servidor.
+
+9.4. A administradora poderá remover ganhos obtidos por meio de exploração de falhas e tomar medidas disciplinares contra as contas envolvidas.
+
+
+## 10. ENGENHARIA REVERSA E MODIFICAÇÃO DO CLIENTE
+
+10.1. Salvo quando expressamente autorizado pela administradora ou permitido pela legislação aplicável, é proibido:
+
+- modificar o cliente;
+- decompilar;
+- desmontar;
+- realizar engenharia reversa;
+- tentar obter o código-fonte;
+- remover mecanismos de segurança;
+- contornar sistemas de proteção;
+- criar clientes modificados;
+- criar servidores privados não autorizados.
+
+10.2. Também é proibida a criação de ferramentas destinadas a reproduzir ou substituir funcionalidades essenciais do servidor oficial.
+
+
+## 11. SERVIDORES PRIVADOS
+
+11.1. É proibida a criação, disponibilização ou manutenção de servidores privados que utilizem código, arquivos, protocolos, recursos ou elementos proprietários do ZARD ONLINE sem autorização expressa.
+
+11.2. Também é proibido utilizar o nome, marca, personagens, mapas, arquivos ou demais elementos do Jogo para criar um serviço que possa ser confundido com o servidor oficial.
+
+
+## 12. PROPRIEDADE INTELECTUAL
+
+12.1. O Jogo, incluindo seu código, servidor, cliente, personagens, mapas, músicas, efeitos sonoros, artes, modelos 3D, histórias, nomes, marcas, interfaces e demais elementos, pertence à administradora ou aos respectivos licenciadores.
+
+12.2. O usuário recebe apenas uma licença limitada, pessoal, revogável e não exclusiva para utilizar o Jogo de acordo com estes Termos.
+
+12.3. Nenhuma disposição destes Termos transfere ao usuário qualquer direito de propriedade sobre o Jogo.
+
+12.4. É proibida a reprodução, distribuição, comercialização ou utilização não autorizada dos elementos protegidos do Jogo.
+
+
+## 13. CONTEÚDO CRIADO PELO USUÁRIO
+
+13.1. O Jogo poderá permitir que os usuários enviem ou publiquem conteúdos, como:
+
+- mensagens;
+- nomes;
+- imagens;
+- comentários;
+- textos;
+- clãs;
+- guildas;
+- descrições;
+- outros conteúdos disponibilizados pelas funcionalidades do Jogo.
+
+13.2. O usuário permanece responsável pelo conteúdo que publicar.
+
+13.3. É proibido publicar conteúdo que:
+
+- viole a legislação;
+- infrinja direitos autorais;
+- contenha informações pessoais de terceiros;
+- seja fraudulento;
+- contenha malware;
+- promova atividades ilegais;
+- contenha conteúdo discriminatório ou de assédio.
+
+13.4. A administradora poderá remover conteúdos que violem estes Termos ou as regras da comunidade.
+
+
+## 14. GUILDS, CLÃS E INTERAÇÃO ENTRE JOGADORES
+
+14.1. O Jogo poderá disponibilizar sistemas de guildas, clãs, grupos e comunidades.
+
+14.2. Os administradores de guildas são responsáveis pelas configurações e decisões realizadas dentro das ferramentas disponibilizadas pelo Jogo.
+
+14.3. A administradora não será responsável por acordos particulares realizados entre jogadores fora dos sistemas oficiais do Jogo.
+
+14.4. É proibido utilizar guildas, clãs ou grupos para organizar atividades fraudulentas, ataques coordenados a outros usuários ou outras práticas proibidas.
+
+
+## 15. DISPONIBILIDADE DOS SERVIDORES
+
+15.1. A administradora poderá realizar manutenções programadas ou emergenciais.
+
+15.2. O servidor poderá ficar temporariamente indisponível em razão de:
+
+- manutenção;
+- atualizações;
+- falhas técnicas;
+- ataques cibernéticos;
+- problemas de infraestrutura;
+- falhas de provedores;
+- problemas de conectividade;
+- situações de força maior.
+
+15.3. Sempre que possível, manutenções programadas serão comunicadas previamente.
+
+15.4. A administradora poderá reiniciar servidores ou realizar intervenções emergenciais quando necessário para preservar a estabilidade e segurança do Jogo.
+
+
+## 16. ATUALIZAÇÕES E ALTERAÇÕES DO JOGO
+
+16.1. O cliente poderá receber atualizações automáticas ou manuais.
+
+16.2. As atualizações poderão incluir:
+
+- novos conteúdos;
+- correções de bugs;
+- alterações de balanceamento;
+- melhorias de segurança;
+- alterações gráficas;
+- alterações de sistemas;
+- novos mapas;
+- novos personagens;
+- novos itens;
+- remoção ou substituição de funcionalidades.
+
+16.3. Algumas atualizações poderão ser necessárias para continuar acessando o servidor.
+
+16.4. A administradora poderá alterar sistemas e mecânicas do Jogo para preservar seu equilíbrio e funcionamento.
+
+
+## 17. SEGURANÇA E ANTI-CHEAT
+
+17.1. O Jogo poderá utilizar sistemas destinados a identificar comportamentos incompatíveis com as regras, incluindo mecanismos anti-cheat, anti-bot e antifraude.
+
+17.2. Esses mecanismos poderão analisar informações técnicas relacionadas ao funcionamento do cliente e da comunicação com os servidores.
+
+17.3. O usuário não poderá desativar, bloquear ou tentar contornar mecanismos de segurança utilizados pelo Jogo.
+
+17.4. Tentativas de manipular ou interferir nos sistemas de segurança poderão resultar em suspensão ou encerramento da conta.
+
+
+## 18. SUSPENSÃO E BANIMENTO
+
+18.1. A administradora poderá aplicar medidas disciplinares quando houver violação destes Termos ou das regras oficiais do Jogo.
+
+18.2. As medidas poderão incluir:
+
+- advertência;
+- remoção de conteúdo;
+- remoção de itens obtidos irregularmente;
+- bloqueio temporário;
+- suspensão temporária;
+- suspensão permanente;
+- encerramento da conta.
+
+18.3. A gravidade da penalidade poderá considerar:
+
+- natureza da infração;
+- reincidência;
+- vantagem obtida;
+- prejuízo causado a terceiros;
+- impacto na economia do Jogo;
+- impacto na segurança;
+- tentativa de ocultação da infração.
+
+18.4. Infrações graves poderão resultar em suspensão ou encerramento imediato da conta.
+
+18.5. A administradora poderá adotar medidas preventivas durante investigações de fraude ou comprometimento da segurança.
+
+18.6. O usuário poderá entrar em contato com o suporte para solicitar revisão de uma penalidade, conforme os procedimentos disponibilizados pela administradora.
+
+
+## 19. CONTAS COMPROMETIDAS
+
+19.1. Caso uma conta seja comprometida por terceiros, o usuário deverá comunicar imediatamente a administradora.
+
+19.2. A administradora poderá bloquear temporariamente a conta para preservar sua segurança.
+
+19.3. A recuperação de itens, personagens ou progresso poderá depender da disponibilidade de registros técnicos e das possibilidades de restauração do sistema.
+
+19.4. A administradora não garante que será possível restaurar todos os dados perdidos.
+
+
+## 20. PROTEÇÃO DE DADOS E PRIVACIDADE
+
+20.1. O Jogo poderá coletar e tratar dados pessoais necessários para prestação, segurança e funcionamento dos serviços.
+
+20.2. Esses dados poderão incluir, conforme aplicável:
+
+- informações de cadastro;
+- identificadores da conta;
+- endereço de e-mail;
+- informações de acesso;
+- endereço IP;
+- informações do dispositivo;
+- registros de conexão;
+- informações relacionadas ao funcionamento do cliente;
+- registros de atividades dentro do Jogo;
+- informações relacionadas a compras;
+- registros necessários para prevenção de fraude.
+
+20.3. O tratamento de dados pessoais será realizado de acordo com a legislação aplicável e com a Política de Privacidade do Jogo.
+
+20.4. O usuário deverá consultar a Política de Privacidade para obter informações detalhadas sobre coleta, utilização, armazenamento, compartilhamento e direitos relacionados aos seus dados pessoais.
+
+20.5. A Política de Privacidade constitui documento complementar e integrante destes Termos de Uso.
+
+
+## 21. REGISTROS DE SEGURANÇA E ANTI-FRAUDE
+
+21.1. Para proteger o Jogo e seus usuários, poderão ser mantidos registros técnicos relacionados a acessos, conexões, erros, atividades suspeitas e eventos de segurança.
+
+21.2. Esses registros poderão ser utilizados para:
+
+- prevenção de fraudes;
+- investigação de trapaças;
+- segurança da conta;
+- investigação de abuso;
+- proteção da infraestrutura;
+- cumprimento de obrigações legais.
+
+21.3. A utilização e retenção desses registros observarão a legislação aplicável e a Política de Privacidade.
+
+
+## 22. CRIANÇAS E ADOLESCENTES
+
+22.1. O acesso ao Jogo estará sujeito à classificação indicativa e às regras aplicáveis à faixa etária correspondente.
+
+22.2. Quando necessário, a utilização do Jogo por menores deverá ocorrer com a participação ou autorização do responsável legal, conforme a legislação aplicável.
+
+22.3. A administradora poderá implementar mecanismos adicionais de proteção para usuários menores de idade.
+
+
+## 23. LIMITAÇÃO DE RESPONSABILIDADE
+
+23.1. O Jogo é disponibilizado dentro das condições técnicas existentes e poderá apresentar indisponibilidades, erros ou interrupções.
+
+23.2. A administradora não será responsável por problemas decorrentes exclusivamente de:
+
+- conexão de Internet do usuário;
+- problemas no computador;
+- incompatibilidade de hardware;
+- falhas no sistema operacional;
+- programas de terceiros;
+- vírus ou malware;
+- interrupções de provedores externos;
+- problemas de infraestrutura de terceiros.
+
+23.3. A administradora não garante que o progresso, itens, personagens ou demais elementos virtuais permanecerão disponíveis indefinidamente.
+
+23.4. O usuário reconhece que determinados elementos virtuais podem ser modificados em razão de atualizações, correções, balanceamento ou segurança.
+
+23.5. As limitações de responsabilidade deste documento deverão ser interpretadas em conformidade com os direitos que não podem ser afastados pela legislação aplicável.
+
+
+## 24. ENCERRAMENTO DO SERVIÇO
+
+24.1. A administradora poderá, mediante as condições aplicáveis e observada a legislação pertinente, encerrar ou modificar o Jogo, servidores ou determinadas funcionalidades.
+
+24.2. Em caso de encerramento definitivo, a administradora poderá comunicar os usuários pelos canais oficiais quando razoavelmente possível.
+
+24.3. O encerramento do servidor poderá resultar na indisponibilidade de personagens, itens, progresso e demais elementos virtuais.
+
+24.4. Itens e moedas virtuais não representam moeda oficial, investimento ou ativo financeiro.
+
+24.5. Salvo quando expressamente permitido pela administradora, itens, personagens e moedas virtuais não poderão ser convertidos em dinheiro real.
+
+
+## 25. PROIBIÇÃO DE FRAUDE
+
+25.1. É proibido utilizar o Jogo para realizar ou facilitar atividades fraudulentas.
+
+25.2. Também são proibidos:
+
+- chargebacks fraudulentos;
+- utilização de cartões de terceiros sem autorização;
+- falsificação de comprovantes;
+- manipulação de sistemas de pagamento;
+- exploração de falhas de pagamento;
+- obtenção fraudulenta de moedas ou itens;
+- venda fraudulenta de contas.
+
+25.3. Atividades suspeitas poderão ser investigadas e encaminhadas às autoridades competentes quando necessário.
+
+
+## 26. COMUNICAÇÃO OFICIAL
+
+26.1. As comunicações oficiais do Jogo poderão ocorrer por meio de:
+
+- cliente do jogo;
+- site oficial;
+- fórum oficial;
+- e-mail;
+- Discord oficial;
+- redes sociais oficiais;
+- outros canais divulgados pela administradora.
+
+26.2. O usuário deverá verificar os canais oficiais para acompanhar atualizações, manutenções e alterações relevantes.
+
+
+## 27. SUPORTE
+
+27.1. O suporte poderá ser disponibilizado por meio de [SITE/DISCORD/EMAIL/SISTEMA DE TICKETS].
+
+27.2. O suporte poderá auxiliar em questões relacionadas a:
+
+- acesso à conta;
+- problemas técnicos;
+- pagamentos;
+- denúncias;
+- segurança;
+- bugs;
+- recuperação de conta.
+
+27.3. A equipe de suporte poderá solicitar informações necessárias para verificar a titularidade da conta.
+
+27.4. A equipe nunca deverá solicitar a senha da conta.
+
+
+## 28. ALTERAÇÕES NAS REGRAS DO JOGO
+
+28.1. As regras de conduta poderão ser atualizadas conforme o desenvolvimento da comunidade e do Jogo.
+
+28.2. Alterações poderão ser realizadas para:
+
+- melhorar a experiência dos jogadores;
+- combater fraudes;
+- preservar a economia;
+- corrigir abusos;
+- melhorar a segurança;
+- adequar o Jogo à legislação.
+
+28.3. A versão mais recente das regras será disponibilizada nos canais oficiais.
+
+
+## 29. LEGISLAÇÃO APLICÁVEL
+
+29.1. Estes Termos serão interpretados de acordo com as leis da República Federativa do Brasil.
+
+29.2. A utilização do serviço online também observará a legislação brasileira aplicável ao ambiente digital, incluindo o Marco Civil da Internet, quando aplicável.
+
+29.3. As disposições destes Termos não têm por objetivo excluir direitos assegurados obrigatoriamente pela legislação aplicável.
+
+
+## 30. RESOLUÇÃO DE DISPUTAS
+
+30.1. Eventuais problemas deverão, preferencialmente, ser inicialmente encaminhados ao suporte oficial para tentativa de resolução.
+
+30.2. Caso não seja possível solucionar a questão administrativamente, serão observados os mecanismos de resolução de conflitos previstos na legislação aplicável.
+
+30.3. Quando houver relação de consumo, serão respeitadas as regras de competência e demais direitos previstos na legislação de proteção ao consumidor.
+
+
+## 31. DISPOSIÇÕES FINAIS
+
+31.1. Caso qualquer disposição destes Termos seja considerada inválida ou inexigível, as demais disposições permanecerão em vigor na extensão permitida pela legislação.
+
+31.2. A eventual tolerância da administradora em relação a determinada violação não constituirá renúncia ao direito de exigir o cumprimento destes Termos posteriormente.
+
+31.3. Estes Termos, juntamente com a Política de Privacidade e demais regras oficiais do Jogo, constituem as condições aplicáveis à utilização do serviço.
+
+31.4. Em caso de conflito entre documentos, deverá ser observada a legislação aplicável e, quando pertinente, a ordem de prevalência definida nos documentos oficiais.
+
+
+## 32. RECOMENDAÇÕES DE SEGURANÇA
+
+32.1. O usuário deve:
+
+- utilizar senha exclusiva;
+- ativar autenticação adicional quando disponível;
+- não compartilhar sua conta;
+- não utilizar programas suspeitos;
+- baixar o cliente somente de fontes oficiais;
+- não compartilhar códigos de recuperação;
+- desconfiar de ofertas fora dos canais oficiais.
+
+32.2. A administradora nunca garante a segurança de contas que tenham suas credenciais voluntariamente compartilhadas pelo titular.
+

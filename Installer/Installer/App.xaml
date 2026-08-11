@@ -1,0 +1,40 @@
+﻿<Application x:Class="Installer.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:models="clr-namespace:Installer.Models"
+             xmlns:views="clr-namespace:Installer.Views"
+              xmlns:helpers="clr-namespace:Installer.Helpers"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Assets/Styles/HeaderButtons.xaml" />
+                <ResourceDictionary Source="/Assets/Styles/ScrollBar.xaml"/>
+                <ResourceDictionary Source="/Assets/Styles/CheckBox.xaml"/>
+                <ResourceDictionary Source="/Assets/Styles/Buttons.xaml"/>
+                <ResourceDictionary Source="/Assets/Styles/TextBox.xaml"/>
+                <ResourceDictionary Source="/Assets/Styles/Progress.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <BooleanToVisibilityConverter x:Key="BoolToVisibility" />
+        <DataTemplate DataType="{x:Type models:WelcomeViewModel}">
+            <views:Welcome />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:TermsViewModel}">
+            <views:Terms />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:InstallPathViewModel}">
+            <views:InstallPath />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:ProgressViewModel}">
+            <views:Progress />
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type models:FinishViewModel}">
+            <views:Finish />
+        </DataTemplate>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

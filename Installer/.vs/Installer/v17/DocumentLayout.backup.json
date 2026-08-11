@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marco\\source\\repos\\Installer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{077BBD3F-DA81-4311-B65A-24C51CDE0EC2}|Installer\\Installer.csproj|c:\\users\\marco\\source\\repos\\installer\\installer\\installer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{077BBD3F-DA81-4311-B65A-24C51CDE0EC2}|Installer\\Installer.csproj|solutionrelative:installer\\installer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{077BBD3F-DA81-4311-B65A-24C51CDE0EC2}|Installer\\Installer.csproj|c:\\users\\marco\\source\\repos\\installer\\installer\\models\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{077BBD3F-DA81-4311-B65A-24C51CDE0EC2}|Installer\\Installer.csproj|solutionrelative:installer\\models\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Installer",
+              "DocumentMoniker": "C:\\Users\\marco\\source\\repos\\Installer\\Installer\\Installer.csproj",
+              "RelativeDocumentMoniker": "Installer\\Installer.csproj",
+              "ToolTip": "C:\\Users\\marco\\source\\repos\\Installer\\Installer\\Installer.csproj",
+              "RelativeToolTip": "Installer\\Installer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-11T00:53:35.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Welcome.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\source\\repos\\Installer\\Installer\\Models\\Welcome.cs",
+              "RelativeDocumentMoniker": "Installer\\Models\\Welcome.cs",
+              "ToolTip": "C:\\Users\\marco\\source\\repos\\Installer\\Installer\\Models\\Welcome.cs",
+              "RelativeToolTip": "Installer\\Models\\Welcome.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAawEAAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-11T00:38:01.677Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

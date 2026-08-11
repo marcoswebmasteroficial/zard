@@ -1,0 +1,2 @@
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\win-x64\Launcher.pdb
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\win-x64\Launcher.exe

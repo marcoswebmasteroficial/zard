@@ -1,0 +1,37 @@
+﻿<UserControl x:Class="Installer.Views.Header"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="38">
+
+    <Border Background="#2B2B2B" CornerRadius="6,6,0,0"
+            MouseDown="Header_MouseDown">
+
+		<Grid>
+			<TextBlock Text="Instalador Zard Online"
+					   VerticalAlignment="Center"
+					   Margin="16 0"
+					   Foreground="White"
+					   FontSize="14" />
+
+			<Grid HorizontalAlignment="Right"
+				  VerticalAlignment="Stretch">
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition Width="40"/>
+					<ColumnDefinition Width="40"/>
+				</Grid.ColumnDefinitions>
+
+				<Button Grid.Column="0"
+						Style="{StaticResource HeaderButtonMinimize}"
+						Content="_" Click="Minimize_Click"
+						VerticalAlignment="Stretch"/>
+
+				<Button Grid.Column="1"
+						Style="{StaticResource HeaderButtonClose}"
+						Content="X" Click="Close_Click"
+						VerticalAlignment="Stretch"/>
+			</Grid>
+		</Grid>
+
+	</Border>
+
+</UserControl>

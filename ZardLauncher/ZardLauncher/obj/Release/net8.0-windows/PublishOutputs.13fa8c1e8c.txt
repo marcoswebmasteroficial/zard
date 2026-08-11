@@ -1,0 +1,5 @@
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\ZardLauncher.exe
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\ZardLauncher.dll
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\ZardLauncher.deps.json
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\ZardLauncher.runtimeconfig.json
+C:\Users\marco\source\repos\ZardLauncher\ZardLauncher\bin\Release\net8.0-windows\publish\ZardLauncher.pdb

@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marco\\source\\repos\\ZardLauncher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89CAB754-5292-4D7C-8EA7-57B17DCFC040}|ZardLauncher\\ZardLauncher.csproj|c:\\users\\marco\\source\\repos\\zardlauncher\\zardlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89CAB754-5292-4D7C-8EA7-57B17DCFC040}|ZardLauncher\\ZardLauncher.csproj|solutionrelative:zardlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89CAB754-5292-4D7C-8EA7-57B17DCFC040}|ZardLauncher\\ZardLauncher.csproj|c:\\users\\marco\\source\\repos\\zardlauncher\\zardlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{89CAB754-5292-4D7C-8EA7-57B17DCFC040}|ZardLauncher\\ZardLauncher.csproj|solutionrelative:zardlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\source\\repos\\ZardLauncher\\ZardLauncher\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ZardLauncher\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\marco\\source\\repos\\ZardLauncher\\ZardLauncher\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ZardLauncher\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAgwK8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T22:01:21.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\marco\\source\\repos\\ZardLauncher\\ZardLauncher\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ZardLauncher\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\marco\\source\\repos\\ZardLauncher\\ZardLauncher\\MainWindow.xaml",
+              "RelativeToolTip": "ZardLauncher\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-06T21:58:43.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

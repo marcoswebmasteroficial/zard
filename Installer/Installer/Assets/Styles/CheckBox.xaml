@@ -1,0 +1,67 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Cores - Tema Dark -->
+    <SolidColorBrush x:Key="CheckBoxBorderColor" Color="#555555"/>
+    <SolidColorBrush x:Key="CheckBoxBorderHoverColor" Color="#0078D4"/>
+    <SolidColorBrush x:Key="CheckBoxCheckedColor" Color="#0078D4"/>
+    <SolidColorBrush x:Key="CheckBoxBackgroundColor" Color="#3F3F46"/>
+
+    <!-- Estilo do CheckBox -->
+    <Style x:Key="ModernCheckBox" TargetType="{x:Type CheckBox}">
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Foreground" Value="#E0E0E0"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="{x:Type CheckBox}">
+                    <StackPanel Orientation="Horizontal">
+                        <!-- Box do CheckBox -->
+                        <Border x:Name="CheckBoxBorder"
+                                Width="20"
+                                Height="20"
+                                Background="{StaticResource CheckBoxBackgroundColor}"
+                                BorderBrush="{StaticResource CheckBoxBorderColor}"
+                                BorderThickness="2"
+                                CornerRadius="3"
+                                VerticalAlignment="Center">
+                            <!-- Checkmark -->
+                            <Path x:Name="CheckMark"
+                                  Data="M 0,5 L 4,9 L 10,0"
+                                  Stroke="{StaticResource CheckBoxCheckedColor}"
+                                  StrokeThickness="2"
+                                  Visibility="Collapsed"
+                                  Margin="3"/>
+                        </Border>
+
+                        <!-- Texto do CheckBox -->
+                        <ContentPresenter Margin="8,0,0,0"
+                                          VerticalAlignment="Center"
+                                          Content="{TemplateBinding Content}"/>
+                    </StackPanel>
+
+                    <!-- Triggers para estados visuais -->
+                    <ControlTemplate.Triggers>
+                        <!-- Quando está marcado -->
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="CheckMark" Property="Visibility" Value="Visible"/>
+                            <Setter TargetName="CheckBoxBorder" Property="Background" Value="#1E3A5F"/>
+                            <Setter TargetName="CheckBoxBorder" Property="BorderBrush" Value="{StaticResource CheckBoxCheckedColor}"/>
+                        </Trigger>
+
+                        <!-- Quando o mouse passa por cima -->
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="CheckBoxBorder" Property="BorderBrush" Value="{StaticResource CheckBoxBorderHoverColor}"/>
+                        </Trigger>
+
+                        <!-- Quando está desabilitado -->
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter Property="Opacity" Value="0.5"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+</ResourceDictionary>

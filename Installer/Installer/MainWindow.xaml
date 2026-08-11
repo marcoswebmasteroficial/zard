@@ -1,0 +1,56 @@
+﻿<Window x:Class="Installer.MainWindow"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+	xmlns:views="clr-namespace:Installer.Views"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Width="800"
+        Height="500">
+    <Border  CornerRadius="6">
+        <Grid Background="#1F1F1F">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="38"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <views:Header Grid.Row="0"/>
+            <ContentControl Grid.Row="1"
+                            Content="{Binding State.Page}" />
+            <StackPanel Grid.Row="2"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Margin="0,10,10,10">
+                <Button Content="Voltar"
+                        Margin="0,0,8,0"
+                        Style="{StaticResource SecondaryButton}"
+                        Command="{Binding BackCommand}"
+                        IsEnabled="{Binding State.BackEnabled}"
+                        Visibility="{Binding State.BackVisible, Converter={StaticResource BoolToVisibility}}"/>
+                <Button Content="Avançar"
+                        Style="{StaticResource PrimaryButton}"
+                        Command="{Binding NextCommand}"
+                        IsEnabled="{Binding State.NextEnabled}"
+                        Visibility="{Binding State.NextVisible, Converter={StaticResource BoolToVisibility}}"/>
+                <Button Content="Instalar"
+                        Style="{StaticResource PrimaryButton}"
+                        Command="{Binding InstallCommand}"
+                        IsEnabled="{Binding State.InstallEnabled}"
+                        Visibility="{Binding State.InstallVisible, Converter={StaticResource BoolToVisibility}}"/>
+                <Button Content="Concluir"
+                        Style="{StaticResource SuccessButton}"
+                        Command="{Binding CompleteCommand}"
+                        Visibility="{Binding State.CompleteVisible, Converter={StaticResource BoolToVisibility}}"/>
+                <Button Content="Cancelar"
+                       Style="{StaticResource DangerButton}"
+                        Command="{Binding CancelCommand}"
+                        Visibility="{Binding State.CancelVisible, Converter={StaticResource BoolToVisibility}}"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
+    
