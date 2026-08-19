@@ -6,8 +6,6 @@ using ZardLauncher.Models;
 
 namespace ZardLauncher.Services
 {
-    // Representa um chunk específico que precisa ser baixado,
-    // já junto com a informação de qual arquivo ele pertence.
     public class PendingChunk
     {
         public ChunkFileEntry File { get; set; } = null!;
@@ -16,7 +14,6 @@ namespace ZardLauncher.Services
 
     public class ChunkComparisonService
     {
-        // Verifica, arquivo por arquivo, quais chunks precisam ser baixados.
         public List<PendingChunk> GetChunksNeedingDownload(ChunkManifest manifest, string baseDirectory, long chunkSize)
         {
             var pending = new List<PendingChunk>();
@@ -27,7 +24,6 @@ namespace ZardLauncher.Services
 
                 if (!File.Exists(localPath))
                 {
-                    // arquivo não existe local: todos os chunks precisam ser baixados
                     foreach (var chunk in file.Chunks)
                         pending.Add(new PendingChunk { File = file, Chunk = chunk });
                     continue;
@@ -42,7 +38,6 @@ namespace ZardLauncher.Services
 
                     if (offset >= stream.Length)
                     {
-                        // arquivo local é menor que deveria — falta esse chunk
                         pending.Add(new PendingChunk { File = file, Chunk = chunk });
                         continue;
                     }

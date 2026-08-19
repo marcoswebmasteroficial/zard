@@ -1,6 +1,7 @@
-﻿using System.Configuration;
+using System.Configuration;
 using System.Data;
 using System.Windows;
+using ZardLauncher.Services;
 
 namespace ZardLauncher
 {
@@ -12,6 +13,23 @@ namespace ZardLauncher
 
         protected override void OnStartup(StartupEventArgs e)
         {
+            if (!ElevationHelper.IsRunningAsAdministrator())
+            {
+                bool relaunched = ElevationHelper.TryRelaunchElevated();
+
+                if (!relaunched)
+                {
+                    MessageBox.Show(
+                        "O Zard Launcher precisa ser executado como administrador.",
+                        "Zard Launcher",
+                        MessageBoxButton.OK,
+                        MessageBoxImage.Warning);
+                }
+
+                Shutdown();
+                return;
+            }
+
             _mutex = new Mutex(true, MutexName, out bool isNewInstance);
 
             if (!isNewInstance)

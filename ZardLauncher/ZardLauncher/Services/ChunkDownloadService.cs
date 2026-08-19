@@ -16,12 +16,12 @@ namespace ZardLauncher.Services
         private static readonly HttpClient Http = HttpClientProvider.Instance;
 
         public async Task DownloadAndApplyChunksAsync(
-     List<PendingChunk> pendingChunks,
-     ChunkManifest manifest,
-     string baseDirectory,
-     IProgress<DownloadProgressInfo> progress,
-     int maxParallelDownloads = 4,
-     int maxRetries = 3)
+            List<PendingChunk> pendingChunks,
+            ChunkManifest manifest,
+            string baseDirectory,
+            IProgress<DownloadProgressInfo> progress,
+            int maxParallelDownloads = 4,
+            int maxRetries = 3)
         {
             if (pendingChunks.Count == 0)
                 return;
@@ -34,10 +34,6 @@ namespace ZardLauncher.Services
             Directory.CreateDirectory(tempChunksFolder);
 
             using var semaphore = new SemaphoreSlim(maxParallelDownloads);
-
-            // Se qualquer chunk desistir de vez (esgotou as tentativas), cancela
-            // todos os outros downloads em andamento, em vez de deixar cada um
-            // falhar sozinho — evita ficar "lento demais" quando o servidor cai.
             using var giveUpSignal = new CancellationTokenSource();
 
             var downloadTasks = pendingChunks.Select(async pending =>
@@ -45,7 +41,8 @@ namespace ZardLauncher.Services
                 await semaphore.WaitAsync(giveUpSignal.Token);
                 try
                 {
-                    string chunkUrl = $"{manifest.ChunksBaseUrl}/{pending.File.Path}/{pending.Chunk.Index:D4}.chunk";
+                    string relativePath = pending.File.Path.Replace('\\', '/');
+                    string chunkUrl = $"{manifest.ChunksBaseUrl}/{relativePath}/{pending.Chunk.Index:D4}.chunk";
                     string tempChunkPath = GetTempChunkPath(tempChunksFolder, pending.File.Path, pending.Chunk.Index);
 
                     string? tempChunkDir = Path.GetDirectoryName(tempChunkPath);
@@ -67,7 +64,6 @@ namespace ZardLauncher.Services
                 }
                 catch (OperationCanceledException) when (giveUpSignal.IsCancellationRequested)
                 {
-                    // outro chunk já desistiu antes — não precisa lançar erro duplicado daqui
                 }
                 finally
                 {
@@ -81,8 +77,6 @@ namespace ZardLauncher.Services
             }
             catch
             {
-                // se algum chunk realmente falhou de vez (não só cancelado pelos outros),
-                // relança pra quem chamou saber que o update não completou
                 if (!giveUpSignal.IsCancellationRequested)
                     throw;
 
@@ -92,19 +86,19 @@ namespace ZardLauncher.Services
             if (giveUpSignal.IsCancellationRequested)
                 throw new InvalidOperationException("Falha ao baixar atualização — verifique sua conexão e tente novamente.");
 
-            // Remonta cada arquivo afetado, juntando chunks reaproveitados
-            // do arquivo antigo + chunks novos baixados, na ordem certa.
             var affectedFiles = pendingChunks.Select(p => p.File).DistinctBy(f => f.Path);
 
             foreach (var file in affectedFiles)
             {
-                RebuildFile(file, baseDirectory, tempChunksFolder);
+                var fileRef = file;
+                await Task.Run(() => RebuildFile(fileRef, baseDirectory, tempChunksFolder));
             }
 
-            Directory.Delete(tempChunksFolder, true);
+            await Task.Run(() => Directory.Delete(tempChunksFolder, true));
         }
 
-        private async Task DownloadWithRetryAsync(string url, string destPath, int maxRetries, CancellationTokenSource giveUpSignal)
+        private async Task DownloadWithRetryAsync(
+            string url, string destPath, string expectedSha256, int maxRetries, CancellationTokenSource giveUpSignal)
         {
             int attempt = 0;
             while (true)
@@ -117,12 +111,18 @@ namespace ZardLauncher.Services
                 try
                 {
                     byte[] data = await Http.GetByteArrayAsync(url, linked.Token);
+
+                    string actualHash = await Task.Run(() => ComputeSha256(data));
+                    if (!string.Equals(actualHash, expectedSha256, StringComparison.OrdinalIgnoreCase))
+                    {
+                        throw new InvalidOperationException($"Hash não confere para '{url}' — arquivo corrompido no download.");
+                    }
+
                     await File.WriteAllBytesAsync(destPath, data);
                     return;
                 }
                 catch (OperationCanceledException) when (giveUpSignal.IsCancellationRequested)
                 {
-                    // outro chunk já desistiu — não adianta continuar tentando esse aqui
                     throw;
                 }
                 catch when (attempt < maxRetries)
@@ -131,7 +131,6 @@ namespace ZardLauncher.Services
                 }
                 catch
                 {
-                    // essa tentativa era a última — avisa todo mundo pra desistir também
                     giveUpSignal.Cancel();
                     throw;
                 }
@@ -157,13 +156,11 @@ namespace ZardLauncher.Services
 
                     if (File.Exists(tempChunkPath))
                     {
-                        // chunk foi baixado agora
                         byte[] data = File.ReadAllBytes(tempChunkPath);
                         output.Write(data, 0, data.Length);
                     }
                     else if (oldFileStream != null)
                     {
-                        // chunk reaproveitado do arquivo antigo (não mudou)
                         long offset = GetChunkOffset(file, chunk.Index);
                         oldFileStream.Seek(offset, SeekOrigin.Begin);
 
@@ -201,46 +198,6 @@ namespace ZardLauncher.Services
         private static string GetTempChunkPath(string tempChunksFolder, string filePath, int chunkIndex)
         {
             return Path.Combine(tempChunksFolder, filePath, $"{chunkIndex:D4}.chunk");
-        }
-
-        private async Task DownloadWithRetryAsync(
-            string url, string destPath, string expectedSha256, int maxRetries, CancellationTokenSource giveUpSignal)
-        {
-            int attempt = 0;
-            while (true)
-            {
-                attempt++;
-
-                using var perAttemptTimeout = new CancellationTokenSource(TimeSpan.FromSeconds(15));
-                using var linked = CancellationTokenSource.CreateLinkedTokenSource(perAttemptTimeout.Token, giveUpSignal.Token);
-
-                try
-                {
-                    byte[] data = await Http.GetByteArrayAsync(url, linked.Token);
-
-                    string actualHash = ComputeSha256(data);
-                    if (!string.Equals(actualHash, expectedSha256, StringComparison.OrdinalIgnoreCase))
-                    {
-                        throw new InvalidOperationException($"Hash não confere para '{url}' — arquivo corrompido no download.");
-                    }
-
-                    await File.WriteAllBytesAsync(destPath, data);
-                    return;
-                }
-                catch (OperationCanceledException) when (giveUpSignal.IsCancellationRequested)
-                {
-                    throw;
-                }
-                catch when (attempt < maxRetries)
-                {
-                    await Task.Delay(1000 * attempt);
-                }
-                catch
-                {
-                    giveUpSignal.Cancel();
-                    throw;
-                }
-            }
         }
 
         private static string ComputeSha256(byte[] data)

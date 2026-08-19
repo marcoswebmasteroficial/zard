@@ -1,0 +1,41 @@
+<Window x:Class="ZardLauncher.SplashWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Background="Transparent"
+        AllowsTransparency="True"
+        ShowInTaskbar="False"
+        Topmost="True"
+        WindowStartupLocation="CenterScreen"
+        Width="320" Height="320">
+
+    <Border Background="{StaticResource BrushBackgroundDeep}" CornerRadius="12">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Image Source="/Assets/Logo.png" Width="150" Stretch="Uniform"
+                   RenderOptions.BitmapScalingMode="HighQuality"
+                   HorizontalAlignment="Center" Margin="0,0,0,28"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Ellipse x:Name="Dot1" Width="9" Height="9" Fill="{StaticResource BrushGold}" Margin="5,0" Opacity="0.35"/>
+                <Ellipse x:Name="Dot2" Width="9" Height="9" Fill="{StaticResource BrushGold}" Margin="5,0" Opacity="0.35"/>
+                <Ellipse x:Name="Dot3" Width="9" Height="9" Fill="{StaticResource BrushGold}" Margin="5,0" Opacity="0.35"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+
+    <Window.Triggers>
+        <EventTrigger RoutedEvent="Window.Loaded">
+            <BeginStoryboard>
+                <Storyboard RepeatBehavior="Forever">
+                    <DoubleAnimation Storyboard.TargetName="Dot1" Storyboard.TargetProperty="Opacity"
+                                     From="0.35" To="1" Duration="0:0:0.5" AutoReverse="True" BeginTime="0:0:0"/>
+                    <DoubleAnimation Storyboard.TargetName="Dot2" Storyboard.TargetProperty="Opacity"
+                                     From="0.35" To="1" Duration="0:0:0.5" AutoReverse="True" BeginTime="0:0:0.16"/>
+                    <DoubleAnimation Storyboard.TargetName="Dot3" Storyboard.TargetProperty="Opacity"
+                                     From="0.35" To="1" Duration="0:0:0.5" AutoReverse="True" BeginTime="0:0:0.32"/>
+                </Storyboard>
+            </BeginStoryboard>
+        </EventTrigger>
+    </Window.Triggers>
+</Window>

@@ -59,7 +59,7 @@ namespace ZardLauncher {
             
             #line default
             #line hidden
-            System.Uri resourceLocater = new System.Uri("/Launcher;component/app.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Launcher;V1.0.0.0;component/app.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\App.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -1,0 +1,23 @@
+<UserControl x:Class="ZardLauncher.Components.MainContent"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:components="clr-namespace:ZardLauncher.Components"
+             mc:Ignorable="d"
+             Background="{StaticResource BrushBackgroundDeep}">
+
+    <Grid Margin="20,15,15,10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="20,0,20,0">
+            <Image Source="/Assets/Logo.png" Width="150" Stretch="Uniform" HorizontalAlignment="Left"
+                   RenderOptions.BitmapScalingMode="HighQuality"/>
+        </StackPanel>
+
+        <components:News Grid.Column="1" x:Name="NewsPanel" VerticalAlignment="Top" Margin="0,0,20,0"/>
+    </Grid>
+</UserControl>
